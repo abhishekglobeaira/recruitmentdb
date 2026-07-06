@@ -1,0 +1,6 @@
+{
+  "name": "Recruitment Dashboard",
+  "description": "An end-to-end recruitment tracking dashboard with sheets for resume screening, candidate evaluation, final screening results, and company submissions, featuring interactive metrics, filtering, and Excel/CSV import/export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
